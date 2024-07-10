@@ -1,5 +1,5 @@
 
-###Array
+### Array
 Array.push(element)
 Array.append(element)
 
@@ -13,3 +13,10 @@ if (condition) {
 } else {
   // logical operation 3
 }
+
+if (condition):
+  // logical operation
+elif (condition):
+  // logical operation
+else: 
+  // logical operation
